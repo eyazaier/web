@@ -1,13 +1,18 @@
-# Architecture Web Distribuée – JobBoard
+# UniRide – Covoiturage universitaire en microservices
 
-Année universitaire 2026-2027. Chaque énoncé a sa propre branche.
+Module Architecture Web Distribuée, année universitaire 2026-2027. Chaque chapitre a sa propre branche.
 
-| Branche | Sujet |
+| Branche | Contenu |
 |---|---|
-| [atelier-prosit1](../../tree/atelier-prosit1) | JobBoard : un monolithe face au multi-terminal |
-| [atelier-prosit2](../../tree/atelier-prosit2) | Du backend monolithique aux microservices |
-| [atelier-eureka](../../tree/atelier-eureka) | Implémentation d'Eureka Server |
-| [atelier-actuator](../../tree/atelier-actuator) | Observabilité avec Spring Boot Actuator |
+| [chapitre-1](../../tree/chapitre-1) | Évolution des architectures logicielles |
+| [chapitre-2](../../tree/chapitre-2) | API REST et documentation OpenAPI/Swagger |
+| [chapitre-3](../../tree/chapitre-3) | Migration vers une architecture microservices |
+| [chapitre-4](../../tree/chapitre-4) | Découverte de services (Eureka) et observabilité (Actuator) |
+| [chapitre-5](../../tree/chapitre-5) | API Gateway |
+| [chapitre-6](../../tree/chapitre-6) | Même code que le chapitre 5 |
+| [chapitre-7](../../tree/chapitre-7) | Communication asynchrone avec RabbitMQ |
+| [chapitre-8](../../tree/chapitre-8) | Sécurité avec Keycloak |
+| [chapitre-9](../../tree/chapitre-9) | Conteneurisation avec Docker |
 
 ## Équipe
 
